@@ -1,4 +1,4 @@
-# Study High · B 초기 설정
+# Study High · 초기 설정
 
 Next.js App Router와 TypeScript를 사용하는 팀 저장소의 웹 시작점. 이메일·비밀번호 가입과 로그인, Supabase 쿠키 세션 갱신, 로그인한 사용자만 열 수 있는 계정 화면이 들어 있다. B의 1월 4~5일 범위다. Node 24와 npm 기준이며 설치 버전은 package-lock.json에 고정했다.
 
