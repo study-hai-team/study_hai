@@ -1,0 +1,19 @@
+{
+  "description": "팀 논의용 로컬 예시. API 명세와 DB 마이그레이션은 팀 합의본을 사용한다.",
+  "A_to_B": {
+    "pages": [{"id":"page-2","material_id":"material-1","page_no":2,"slide_text":"페이지 테이블은 가상 페이지 번호를 물리 페이지 번호로 변환한다. 페이지 오프셋은 유지된다."}],
+    "segments": [
+      {"page_id":"page-2","start_sec":60,"end_sec":72,"text":"페이지 번호로 대응하는 물리 페이지를 찾습니다."},
+      {"page_id":"page-2","start_sec":72,"end_sec":83,"text":"페이지 내부의 위치는 그대로 유지합니다."}
+    ],
+    "handwritings":[]
+  },
+  "B_to_C": {
+    "concepts":[{"id":"concept-1","material_id":"material-1","name":"페이지 오프셋"}],
+    "concept_pages":[{"concept_id":"concept-1","page_id":"page-2"}],
+    "quizzes":[{"id":"quiz-1","goal_id":"goal-1","type":"diagnostic","review_id":null,"submitted_at":"2027-01-05T01:00:00Z"}],
+    "questions":[{"id":"question-1","quiz_id":"quiz-1","concept_id":"concept-1","order_no":1,"type":"multiple_choice","prompt":"페이지 변환 전후에 유지되는 것은?","choices":["페이지 오프셋","페이지 테이블의 모든 항목"],"correct_index":0,"model_answer":null,"explanation":"페이지 내부 위치는 유지된다."}],
+    "answers":[{"id":"answer-1","question_id":"question-1","choice_index":1,"text":null,"confidence":2}]
+  },
+  "C_to_B": {"goal_id":"goal-1","concept_id":"concept-1","review_id":"review-1","type":"reassessment"}
+}
